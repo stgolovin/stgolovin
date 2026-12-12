@@ -1,14 +1,10 @@
-Hi, I’m Stanislav Golovin — Senior Python Engineer.
+### Hi, I’m Stanislav Golovin — Python Backend & Applied AI Engineer
 
-I design and scale backend systems for LLM-powered products, with a focus on RAG pipelines, async architectures, and high-load APIs.
+I build production-grade **AI agents, RAG systems, and event-driven Python backends**.
+Currently engineering a multi-tenant enterprise AI platform at **Arteus** — from async APIs and Kafka messaging buses to MCP-connected agents and multimodal video/document pipelines.
 
-Currently working on an AI assistant platform: building retrieval and evaluation pipelines, improving LLM answer quality, and scaling FastAPI services in production. I care about clear architecture, performance, reliability, and long-term maintainability.
-
-**Expertise**:
- LLM & RAG systems (LangChain, LangSmith, evaluation & regression)
- Async backend & APIs (FastAPI, asyncio, aiohttp)
- Microservices, integrations, event-driven systems
- Data & infrastructure (MongoDB, ClickHouse, Kafka, Docker, CI/CD)
- API design, documentation, and engineering best practices
-
-I enjoy solving complex problems at the system level and working in teams with strong engineering culture.
+**Core Focus & Stack:**
+- **Applied AI & Agents:** OpenAI, Gemini, Anthropic, LangChain, MCP (`FastMCP`), Agentic Workflows, Evals (`LangSmith`, `Arize Phoenix / OpenTelemetry`)
+- **Multimodal & Docs:** FFmpeg, AssemblyAI, Google Video Intelligence, OpenCV, LlamaParse, Unstructured, ReportLab
+- **Backend & Messaging:** Python 3.12, FastAPI, `asyncio`, `aiohttp`, `httpx`, WebSockets, Pydantic v2, Apache Kafka, RabbitMQ, Celery
+- **Data & Infrastructure:** MongoDB, ClickHouse, Redis, S3, pytest, Docker, Docker Swarm, GitHub Actions, Nginx, Traefik, Linux
